@@ -177,6 +177,7 @@ Small improvements, compounded daily, lead to significant growth over time.
 | [3861-minimum-capacity-box](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/3861-minimum-capacity-box) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [3895-count-digit-appearances](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
@@ -424,6 +425,7 @@ Small improvements, compounded daily, lead to significant growth over time.
 | [2778-sum-of-squares-of-special-elements](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2951-find-the-peaks](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/2951-find-the-peaks) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/3745-maximize-expression-of-three-elements) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/3880-minimum-absolute-difference-between-two-values) |
 ## Prefix Sum
 |  |
 | ------- |

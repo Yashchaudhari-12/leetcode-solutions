@@ -189,6 +189,7 @@ Small improvements, compounded daily, lead to significant growth over time.
 | [4020-elevator-requests-i](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/4020-elevator-requests-i) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Hash Table
 |  |
 | ------- |
@@ -305,6 +306,7 @@ Small improvements, compounded daily, lead to significant growth over time.
 | [3895-count-digit-appearances](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/3895-count-digit-appearances) |
 | [3959-check-good-integer](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/3959-check-good-integer) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Simulation
 |  |
 | ------- |

@@ -537,4 +537,8 @@ Small improvements, compounded daily, lead to significant growth over time.
 |  |
 | ------- |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->

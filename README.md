@@ -429,6 +429,7 @@ Small improvements, compounded daily, lead to significant growth over time.
 | [0074-search-a-2d-matrix](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/0704-binary-search) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -541,4 +542,8 @@ Small improvements, compounded daily, lead to significant growth over time.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Yashchaudhari-12/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
